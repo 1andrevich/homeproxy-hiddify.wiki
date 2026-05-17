@@ -27,7 +27,7 @@ Then **log out and log back in** to the web UI. An existing session does not pic
 
 **Cause:** Same as above — `luci.homeproxy` not loaded. The feature detection call (`singbox_get_features`) returns empty, so all capability flags are false and the options are hidden.
 
-**Fix:** Same as above — restart rpcd and re-login.
+**Fix:** Check that modules `kmod-nft-tproxy` and `kmod-tun` properly installed and restart rpcd and re-login.
 
 ---
 
